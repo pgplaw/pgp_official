@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:05:11.705744+00:00",
-  "build_id": "c825ccb35ac2",
+  "generated_at": "2026-12-06T03:12:15.914691+00:00",
+  "build_id": "57dbdc964095",
   "site": {
     "channel_username": "PgAntitrust",
     "channel_title": "PG Antitrust | Антимонопольное право",
@@ -20,7 +20,7 @@
   "pagination": {
     "page": 1,
     "page_size": 16,
-    "total_posts": 24,
+    "total_posts": 25,
     "total_pages": 2
   },
   "posts": [
@@ -82,10 +82,9 @@
       "videos": [],
       "tg_url": "https://t.me/PgAntitrust/1495",
       "forwarded_from": {
-        "source_url": "https://t.me/bankrotstvo_mustknow/655",
-        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
-        "channel_username": "bankrotstvo_mustknow",
-        "channel_title": "Банкротство | Взгляд эксперта"
+        "source_url": "https://t.me/PgAntitrust/1495",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
       },
       "reply_to": null
     },
@@ -187,6 +186,48 @@
       "videos": [],
       "tg_url": "https://t.me/PgAntitrust/1491",
       "forwarded_from": {
+        "source_url": "https://t.me/PgAntitrust/1491?single",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
+      },
+      "reply_to": null
+    },
+    {
+      "id": 1492,
+      "date": "2026-11-24T07:13:31+00:00",
+      "text": "🏢 Проекты «Пепеляев Групп» в шорт-листе «Право-300»\n\nДва проекта «Пепеляев Групп» вошли в шорт-лист специальных номинаций рейтинга «Право-300». Теперь победителей определит открытое голосование, и нам важна ваша поддержка!\n \n✔️ Номинация «Законотворческая деятельность» – Реформа законодательства о банкротстве.\n\n✔️ Номинация «Научно-просветительская деятельность» – Магистерская программа МГУ «Право и медицина».\n\n 👉 Проголосовать на сайте «Право-300»\n\nПоддержите нас своим голосом ❤️",
+      "text_html": "<img class=\"post-custom-emoji\" data-emoji-id=\"5318819699012703056\" src=\"data/channels/pg-antitrust/media/custom-emoji/5318819699012703056.webp\" alt=\"🏢\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <strong>Проекты «Пепеляев Групп» в шорт-листе «Право-300»</strong><br><br>Два проекта «Пепеляев Групп» вошли <strong>в шорт-лист специальных номинаций рейтинга «Право-300».</strong> Теперь победителей определит открытое голосование, и нам важна ваша поддержка!<br> <br><img class=\"post-custom-emoji\" data-emoji-id=\"5321399634327799839\" src=\"data/channels/pg-antitrust/media/custom-emoji/5321399634327799839.webp\" alt=\"✔️\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <strong>Номинация «Законотворческая деятельность» </strong>– Реформа законодательства о банкротстве.<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5321399634327799839\" src=\"data/channels/pg-antitrust/media/custom-emoji/5321399634327799839.webp\" alt=\"✔️\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <strong>Номинация «Научно-просветительская деятельность» </strong>– Магистерская программа МГУ «Право и медицина».<br><br> <img class=\"post-custom-emoji\" data-emoji-id=\"5321445783751396709\" src=\"data/channels/pg-antitrust/media/custom-emoji/5321445783751396709.webp\" alt=\"👉\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <a href=\"https://300.pravo.ru/special-awards/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><u>Проголосовать на сайте «Право-300»</u></strong></a><br><br><em>Поддержите нас своим голосом</em> <img class=\"post-custom-emoji\" data-emoji-id=\"5321078800270791690\" src=\"data/channels/pg-antitrust/media/custom-emoji/5321078800270791690.webp\" alt=\"❤️\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\">",
+      "views": 241,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1492-1-0daf951e46fb-v9.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1492-1-0daf951e46fb-v9.jpg",
+          "source_url": "https://cdn4.telesco.pe/file/OZe_rcnCtNGeARUEXZgbTPacpzyqKbYyFF_MJWyYLxENpM7AQAaBt4pu_Z36gJrtoI4fRfXahTwBJnmpZgh5dHlOj0QBuBLjYU3H7V_tokXJKppoCNJDpzXmVpNZQcsHUjqHacVCibDlZlnie3vxQuaA0dRe87Wz2anwumm8bzEjTK_fCleDYCQdr87OZsyfKcoartTUaNUBp-d8v7exrvHjUN0keddoUyVw54p2Jf0m_UI0m3JbkdqKoafp8_H7jpmnR3t6Yzqqo2xBv8fLjLzxV3YGJ6qRlhO7zgG1WQvYhJ-st8l2Fg5kJmbTPplKqDEEGzGev4-9VjP1ln1X1A.jpg",
+          "thumb_width": 640,
+          "thumb_height": 800,
+          "full_width": 1504,
+          "full_height": 1880,
+          "source_width": 1504,
+          "source_height": 1880
+        },
+        {
+          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1492-2-6a38d066cf0e-v9.jpg",
+          "full_url": "data/channels/pg-antitrust/media/posts/1492-2-6a38d066cf0e-v9.jpg",
+          "source_url": "https://cdn4.telesco.pe/file/KbcN-fDvVnlceZx3z9UhC0MtPUaO4LpzdGqKwT1Kbi-ExBTKwBxw01eiOrDkyvvxIaP-tgJIkxhu-kzigWVtXznoiWVonxnSoW2Gdfc7SEhZk4-AlSwIPh7lfBP7hbyeQxBYcMbhYJMjMLZb4cNc8UAY9A0aReuCkekLLVfGbPk1guDu59MTEEb6CQMvYGKgcXgzIbxScfV7E0dbLfVyUUc94R3avr1jZmmqv44l7AzR-mCcrIqTzwwmOXZJG8hNbyNiQAv9KpR0G0OkLgKUJ3HZPl9u9UvG-JkB3qXINvovtnnl_xwvcXwe9nzy-ln6SmouSriiYP9UnMsttgOaww.jpg",
+          "thumb_width": 640,
+          "thumb_height": 800,
+          "full_width": 1504,
+          "full_height": 1880,
+          "source_width": 1504,
+          "source_height": 1880
+        }
+      ],
+      "video_url": null,
+      "videos": [],
+      "tg_url": "https://t.me/PgAntitrust/1492",
+      "forwarded_from": {
         "source_url": "https://t.me/pgp_official/2070",
         "channel_url": "https://t.me/s/pgp_official",
         "channel_username": "pgp_official",
@@ -267,10 +308,9 @@
       "videos": [],
       "tg_url": "https://t.me/PgAntitrust/1488",
       "forwarded_from": {
-        "source_url": "https://t.me/bankrotstvo_mustknow/636",
-        "channel_url": "https://t.me/s/bankrotstvo_mustknow",
-        "channel_username": "bankrotstvo_mustknow",
-        "channel_title": "Банкротство | Взгляд эксперта"
+        "source_url": "https://t.me/PgAntitrust/1488",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
       },
       "reply_to": null
     },
@@ -456,10 +496,9 @@
       "videos": [],
       "tg_url": "https://t.me/PgAntitrust/1480",
       "forwarded_from": {
-        "source_url": "https://t.me/pgp_official/2046",
-        "channel_url": "https://t.me/s/pgp_official",
-        "channel_username": "pgp_official",
-        "channel_title": "Pepeliaev Group | Пепеляев Групп"
+        "source_url": "https://t.me/PgAntitrust/1480",
+        "channel_url": "https://t.me/s/PgAntitrust",
+        "channel_username": "PgAntitrust"
       },
       "reply_to": null
     },
@@ -520,36 +559,6 @@
       "video_url": null,
       "videos": [],
       "tg_url": "https://t.me/PgAntitrust/1478",
-      "forwarded_from": null,
-      "reply_to": null
-    },
-    {
-      "id": 1477,
-      "date": "2026-10-15T07:03:25+00:00",
-      "text": "❗️Спор с ФАС: предотвратить, выиграть или договориться? Итоги Антимонопольного клуба\n\n8 октября состоялась встреча Антимонопольного клуба, посвящённая стратегии и тактике судебного обжалования актов ФАС. За одним столом встретились представители антимонопольного органа, бизнеса и юридического консалтинга, чтобы рассмотреть антимонопольный спор с разных сторон.\n\n📎 В центре обсуждения были три ключевых вопроса.\n\n🔸Как не довести дело до суда?\nКогда стоит обжаловать предупреждение ФАС, какие аргументы способны повлиять на решение комиссии и почему работу с доказательствами нельзя откладывать до судебной стадии?\n\nПредставители Московского УФАС поделились статистикой: в 2025 году из 40 выданных предупреждений 33 были исполнены. Отдельное внимание уделили эффективности обжалования промежуточных актов.\n\n🔸Как повысить шансы на успех в суде?\nУчастники рассмотрели вопросы доказывания в антимонопольных спорах, оспаривания анализа товарного рынка, использования экономических экспертиз и представления новых доказательств. \n\nВажная тема – выбор стратегии защиты ещё на стадии рассмотрения дела комиссией ФАС.\n\n🔸Можно ли договориться с антимонопольным органом?\nМировые соглашения перестают быть исключительно теоретической возможностью. На примерах дел Яндекса, «Северстали» и МТС рассмотрели возможные условия урегулирования, пределы полномочий ФАС и риски для бизнеса и третьих лиц.\n\n🎙 Участниками встречи стали:\nФилипп Кадымов и Алина Даутова (Московское УФАС), Елена Савостина (СУЭК), Айдар Султанов («Пепеляев Групп»).\n\nМодератором выступил Илья Тюленев, главный эксперт журнала «Конкуренция и право», руководитель антимонопольной практики «Пепеляев Групп».\n\n🟧Благодарим спикеров и гостей Антимонопольного клуба за профессиональный диалог и интерес к вопросам конкурентного права!\n\n➖➖➖\nСопровождаем антимонопольные споры на всех стадиях – от взаимодействия с ФАС до судебного обжалования и урегулирования.",
-      "text_html": "<img class=\"post-custom-emoji\" data-emoji-id=\"5433939721787027076\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433939721787027076.webp\" alt=\"❗️\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><strong>Спор с ФАС: предотвратить, выиграть или договориться? Итоги Антимонопольного клуба</strong><br><br>8 октября состоялась встреча Антимонопольного клуба, посвящённая стратегии и тактике судебного обжалования актов ФАС. За одним столом встретились представители антимонопольного органа, бизнеса и юридического консалтинга, чтобы рассмотреть антимонопольный спор с разных сторон.<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5433864525499609803\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433864525499609803.webp\" alt=\"📎\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> В центре обсуждения были три ключевых вопроса.<br><br><blockquote><img class=\"post-custom-emoji\" data-emoji-id=\"5433960784306649469\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433960784306649469.webp\" alt=\"🔸\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><strong>Как не довести дело до суда?</strong><br>Когда стоит обжаловать предупреждение ФАС, какие аргументы способны повлиять на решение комиссии и почему работу с доказательствами нельзя откладывать до судебной стадии?<br><br>Представители Московского УФАС поделились статистикой: в 2025 году из 40 выданных предупреждений 33 были исполнены. Отдельное внимание уделили эффективности обжалования промежуточных актов.<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5433960784306649469\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433960784306649469.webp\" alt=\"🔸\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><strong>Как повысить шансы на успех в суде?</strong><br>Участники рассмотрели вопросы доказывания в антимонопольных спорах, оспаривания анализа товарного рынка, использования экономических экспертиз и представления новых доказательств. <br><br>Важная тема – выбор стратегии защиты ещё на стадии рассмотрения дела комиссией ФАС.<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5433960784306649469\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433960784306649469.webp\" alt=\"🔸\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><strong>Можно ли договориться с антимонопольным органом?</strong><br>Мировые соглашения перестают быть исключительно теоретической возможностью. На примерах дел Яндекса, «Северстали» и МТС рассмотрели возможные условия урегулирования, пределы полномочий ФАС и риски для бизнеса и третьих лиц.</blockquote><br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5436014276890343784\" src=\"data/channels/pg-antitrust/media/custom-emoji/5436014276890343784.webp\" alt=\"🎙\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <strong>Участниками встречи стали:</strong><br>Филипп Кадымов и Алина Даутова (Московское УФАС), Елена Савостина (СУЭК), Айдар Султанов («Пепеляев Групп»).<br><br>Модератором выступил <strong>Илья Тюленев</strong>, главный эксперт журнала «Конкуренция и право», руководитель антимонопольной практики «Пепеляев Групп».<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5433726322041960142\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433726322041960142.webp\" alt=\"🟧\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\">Благодарим спикеров и гостей Антимонопольного клуба за профессиональный диалог и интерес к вопросам конкурентного права!<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5433983362949722599\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433983362949722599.webp\" alt=\"➖\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><img class=\"post-custom-emoji\" data-emoji-id=\"5433983362949722599\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433983362949722599.webp\" alt=\"➖\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><img class=\"post-custom-emoji\" data-emoji-id=\"5433983362949722599\" src=\"data/channels/pg-antitrust/media/custom-emoji/5433983362949722599.webp\" alt=\"➖\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"><br><a href=\"https://www.pgplaw.ru/practice-and-industry/practices/antitrust-regulation/\" target=\"_blank\" rel=\"noopener noreferrer\">Сопровождаем антимонопольные споры на всех стадиях</a> – от взаимодействия с ФАС до судебного обжалования и урегулирования.",
-      "views": 441,
-      "comments_count": 0,
-      "comments_url": null,
-      "photos": [
-        {
-          "thumb_url": "data/channels/pg-antitrust/media/posts/thumbs/1477-1-064e8f3413f4-v9.jpg",
-          "feed_url": "data/channels/pg-antitrust/media/posts/feed/1477-1-064e8f3413f4-v9.jpg",
-          "full_url": "data/channels/pg-antitrust/media/posts/1477-1-064e8f3413f4-v9.jpg",
-          "thumb_width": 800,
-          "thumb_height": 429,
-          "feed_width": 1800,
-          "feed_height": 965,
-          "full_width": 1880,
-          "full_height": 1008,
-          "source_width": 1880,
-          "source_height": 1008,
-          "source_url": "https://cdn4.telesco.pe/file/mTfC-yfcmuRzZECV30o06SZ6hSS5eChDbt-VoRp0R-4VQxw2uwYwI11TTn_Q06HhO8SZ0qi98SCM_-7bDw5LuHtKo_wIR61nDKGJzCAseO5c_bsD8BS1qzNT929XUsfr3sGwsL10yQgvrRSUPwjQbZ-JOTvih5sECNSShwePj_8I3wJ_v_e1e4H2aDH32WccPSgr9jR1g0iYhumKP7h5GB_hwu69HbSFSYvC4raA2Vx3ApeQa3N_B6yPjwCX2XRaZG_Thb9zXt2hpxJNp3nTuD5lBQuFXEKQpz8TTvqpMq9XvkGXtLcMAERhOwkB5a7eGkEx2fB7hTWrgJ7LU0jMJg.jpg"
-        }
-      ],
-      "video_url": null,
-      "videos": [],
-      "tg_url": "https://t.me/PgAntitrust/1477",
       "forwarded_from": null,
       "reply_to": null
     }
