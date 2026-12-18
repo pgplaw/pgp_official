@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:00:40.511Z",
+  "generated_at": "2026-12-18T14:50:01.568Z",
   "success_count": 8,
   "failure_count": 0,
   "failure_channels": [],
@@ -12,7 +12,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 72200,
+      "duration_ms": 90945,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -35,15 +35,6 @@
         }
       },
       "archive_before": {
-        "total_bytes": 1148476834,
-        "file_count": 10317,
-        "media_bytes": 1148080132,
-        "media_files": 10313,
-        "json_files": 4,
-        "page_json_files": 3,
-        "comment_json_files": 0
-      },
-      "archive_after": {
         "total_bytes": 1149170664,
         "file_count": 10321,
         "media_bytes": 1148770240,
@@ -52,11 +43,20 @@
         "page_json_files": 3,
         "comment_json_files": 0
       },
+      "archive_after": {
+        "total_bytes": 1149193016,
+        "file_count": 10321,
+        "media_bytes": 1148796314,
+        "media_files": 10317,
+        "json_files": 4,
+        "page_json_files": 3,
+        "comment_json_files": 0
+      },
       "archive_delta": {
-        "total_bytes": 693830,
-        "file_count": 4,
-        "media_bytes": 690108,
-        "media_files": 4,
+        "total_bytes": 22352,
+        "file_count": 0,
+        "media_bytes": 26074,
+        "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
         "comment_json_files": 0
@@ -69,7 +69,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 36715,
+      "duration_ms": 62925,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -92,15 +92,6 @@
         }
       },
       "archive_before": {
-        "total_bytes": 290144214,
-        "file_count": 2886,
-        "media_bytes": 289897066,
-        "media_files": 2884,
-        "json_files": 2,
-        "page_json_files": 1,
-        "comment_json_files": 0
-      },
-      "archive_after": {
         "total_bytes": 290496325,
         "file_count": 2889,
         "media_bytes": 290249177,
@@ -109,10 +100,19 @@
         "page_json_files": 1,
         "comment_json_files": 0
       },
+      "archive_after": {
+        "total_bytes": 290786105,
+        "file_count": 2892,
+        "media_bytes": 290533480,
+        "media_files": 2890,
+        "json_files": 2,
+        "page_json_files": 1,
+        "comment_json_files": 0
+      },
       "archive_delta": {
-        "total_bytes": 352111,
+        "total_bytes": 289780,
         "file_count": 3,
-        "media_bytes": 352111,
+        "media_bytes": 284303,
         "media_files": 3,
         "json_files": 0,
         "page_json_files": 0,
@@ -126,7 +126,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 58338,
+      "duration_ms": 81183,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -149,15 +149,6 @@
         }
       },
       "archive_before": {
-        "total_bytes": 1779378008,
-        "file_count": 13747,
-        "media_bytes": 1777190986,
-        "media_files": 13736,
-        "json_files": 11,
-        "page_json_files": 10,
-        "comment_json_files": 0
-      },
-      "archive_after": {
         "total_bytes": 1780071843,
         "file_count": 13751,
         "media_bytes": 1777881094,
@@ -166,11 +157,20 @@
         "page_json_files": 10,
         "comment_json_files": 0
       },
+      "archive_after": {
+        "total_bytes": 1781315444,
+        "file_count": 13760,
+        "media_bytes": 1779125442,
+        "media_files": 13749,
+        "json_files": 11,
+        "page_json_files": 10,
+        "comment_json_files": 0
+      },
       "archive_delta": {
-        "total_bytes": 693835,
-        "file_count": 4,
-        "media_bytes": 690108,
-        "media_files": 4,
+        "total_bytes": 1243601,
+        "file_count": 9,
+        "media_bytes": 1244348,
+        "media_files": 9,
         "json_files": 0,
         "page_json_files": 0,
         "comment_json_files": 0
@@ -183,7 +183,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 50530,
+      "duration_ms": 62864,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -215,18 +215,18 @@
         "comment_json_files": 0
       },
       "archive_after": {
-        "total_bytes": 93411153,
+        "total_bytes": 93441970,
         "file_count": 1218,
-        "media_bytes": 93281109,
+        "media_bytes": 93311926,
         "media_files": 1217,
         "json_files": 1,
         "page_json_files": 0,
         "comment_json_files": 0
       },
       "archive_delta": {
-        "total_bytes": 0,
+        "total_bytes": 30817,
         "file_count": 0,
-        "media_bytes": 0,
+        "media_bytes": 30817,
         "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
@@ -240,7 +240,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 53373,
+      "duration_ms": 43790,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -272,18 +272,18 @@
         "comment_json_files": 0
       },
       "archive_after": {
-        "total_bytes": 370876726,
+        "total_bytes": 370907330,
         "file_count": 2741,
-        "media_bytes": 370637964,
+        "media_bytes": 370668568,
         "media_files": 2738,
         "json_files": 3,
         "page_json_files": 2,
         "comment_json_files": 0
       },
       "archive_delta": {
-        "total_bytes": 0,
+        "total_bytes": 30604,
         "file_count": 0,
-        "media_bytes": 0,
+        "media_bytes": 30604,
         "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
@@ -297,7 +297,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 23299,
+      "duration_ms": 31841,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -320,15 +320,6 @@
         }
       },
       "archive_before": {
-        "total_bytes": 203308923,
-        "file_count": 2374,
-        "media_bytes": 202980825,
-        "media_files": 2370,
-        "json_files": 4,
-        "page_json_files": 3,
-        "comment_json_files": 0
-      },
-      "archive_after": {
         "total_bytes": 203558570,
         "file_count": 2377,
         "media_bytes": 203231069,
@@ -337,11 +328,20 @@
         "page_json_files": 3,
         "comment_json_files": 0
       },
+      "archive_after": {
+        "total_bytes": 203593358,
+        "file_count": 2377,
+        "media_bytes": 203265857,
+        "media_files": 2373,
+        "json_files": 4,
+        "page_json_files": 3,
+        "comment_json_files": 0
+      },
       "archive_delta": {
-        "total_bytes": 249647,
-        "file_count": 3,
-        "media_bytes": 250244,
-        "media_files": 3,
+        "total_bytes": 34788,
+        "file_count": 0,
+        "media_bytes": 34788,
+        "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
         "comment_json_files": 0
@@ -354,7 +354,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 32144,
+      "duration_ms": 36005,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -377,15 +377,6 @@
         }
       },
       "archive_before": {
-        "total_bytes": 641808936,
-        "file_count": 5701,
-        "media_bytes": 641020441,
-        "media_files": 5696,
-        "json_files": 5,
-        "page_json_files": 4,
-        "comment_json_files": 0
-      },
-      "archive_after": {
         "total_bytes": 642247028,
         "file_count": 5710,
         "media_bytes": 641457776,
@@ -394,11 +385,20 @@
         "page_json_files": 4,
         "comment_json_files": 0
       },
+      "archive_after": {
+        "total_bytes": 642277053,
+        "file_count": 5710,
+        "media_bytes": 641487801,
+        "media_files": 5705,
+        "json_files": 5,
+        "page_json_files": 4,
+        "comment_json_files": 0
+      },
       "archive_delta": {
-        "total_bytes": 438092,
-        "file_count": 9,
-        "media_bytes": 437335,
-        "media_files": 9,
+        "total_bytes": 30025,
+        "file_count": 0,
+        "media_bytes": 30025,
+        "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
         "comment_json_files": 0
@@ -411,7 +411,7 @@
       "status": "success",
       "exit_code": 0,
       "signal": null,
-      "duration_ms": 26642,
+      "duration_ms": 27804,
       "error": null,
       "telegram_api_credentials": {
         "api_id": false,
@@ -443,18 +443,18 @@
         "comment_json_files": 0
       },
       "archive_after": {
-        "total_bytes": 53863207,
+        "total_bytes": 53885631,
         "file_count": 627,
-        "media_bytes": 53611733,
+        "media_bytes": 53640999,
         "media_files": 625,
         "json_files": 2,
         "page_json_files": 1,
         "comment_json_files": 0
       },
       "archive_delta": {
-        "total_bytes": 0,
+        "total_bytes": 22424,
         "file_count": 0,
-        "media_bytes": 0,
+        "media_bytes": 29266,
         "media_files": 0,
         "json_files": 0,
         "page_json_files": 0,
@@ -463,10 +463,10 @@
     }
   ],
   "archive_totals": {
-    "total_bytes": 4583695516,
-    "media_bytes": 4579120162,
-    "file_count": 39634,
-    "media_files": 39602,
+    "total_bytes": 4585399907,
+    "media_bytes": 4580830387,
+    "file_count": 39646,
+    "media_files": 39614,
     "json_files": 32,
     "page_json_files": 24,
     "comment_json_files": 0
