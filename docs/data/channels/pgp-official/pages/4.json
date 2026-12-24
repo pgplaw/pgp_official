@@ -1,13 +1,77 @@
 {
-  "generated_at": "2026-12-23T17:40:44.485160+00:00",
-  "build_id": "69cca015f267",
+  "generated_at": "2026-12-24T09:30:14.291003+00:00",
+  "build_id": "49c68390ea6e",
   "pagination": {
     "page": 4,
     "page_size": 16,
-    "total_posts": 60,
+    "total_posts": 61,
     "total_pages": 4
   },
   "posts": [
+    {
+      "id": 2030,
+      "date": "2026-10-08T07:32:42+00:00",
+      "text": "💰 Защитили производителя оборудования в споре о применении повышенной таможенной пошлины\n\nВ отношении ввезенных комплектующих вместо стандартной нулевой ставки таможенной пошлины Южная электронная таможня применила повышенную ставку (30% от таможенной стоимости). Основанием стало то, что таможня сочла неподтвержденным происхождение товаров: в сертификате о происхождении в качестве страны назначения была указана Беларусь, а грузополучателем – белорусский посредник, а не российская компания.\n\n▫️Юристы «Пепеляев Групп» разработали правовую позицию, согласно которой указание в сертификате Беларуси в качестве страны назначения и белорусского посредника в качестве грузополучателя не опровергает происхождение товаров.\n\nРассказываем подробнее о деле в карточках и на сайте 👉\n\n#pg_победы",
+      "text_html": "<img class=\"post-custom-emoji\" data-emoji-id=\"5321039527089835344\" src=\"data/channels/pgp-official/media/custom-emoji/5321039527089835344.webp\" alt=\"💰\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\"> <strong>Защитили производителя оборудования в споре о применении повышенной таможенной пошлины</strong><br><br>В отношении ввезенных комплектующих <strong>вместо стандартной нулевой ставки таможенной пошлины Южная электронная таможня применила повышенную ставку</strong> (30% от таможенной стоимости). Основанием стало то, что <strong>таможня сочла неподтвержденным происхождение товаров</strong>: в сертификате о происхождении в качестве страны назначения была указана Беларусь, а грузополучателем – белорусский посредник, а не российская компания.<br><br><img class=\"post-custom-emoji\" data-emoji-id=\"5321258901134412612\" src=\"data/channels/pgp-official/media/custom-emoji/5321258901134412612.webp\" alt=\"▫️\" width=\"24\" height=\"24\" loading=\"lazy\" decoding=\"async\">Юристы «Пепеляев Групп» разработали правовую позицию, согласно которой указание в сертификате Беларуси в качестве страны назначения и белорусского посредника в качестве грузополучателя <strong>не опровергает происхождение товаров</strong>.<br><br><em>Рассказываем подробнее о деле в карточках и </em><a href=\"https://www.pgplaw.ru/our-experience/256760/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>на сайте</em></a><em> </em><em><em><strong>👉</strong></em></em><em><br><br></em>#pg_победы",
+      "views": 776,
+      "comments_count": 0,
+      "comments_url": null,
+      "photos": [
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-1-70fda989160a-v9.jpg",
+          "feed_url": "data/channels/pgp-official/media/posts/2030-1-70fda989160a-v9.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-1-70fda989160a-v9.jpg",
+          "thumb_width": 800,
+          "thumb_height": 450,
+          "full_width": 1880,
+          "full_height": 1058,
+          "source_width": 1880,
+          "source_height": 1058,
+          "source_url": "https://cdn4.telesco.pe/file/MpIUZmHOxT35dqvLlLvX_nOjL-jkJ2rmLq14QJcVtCxIN9_BJE-toxAbnX43rIVg6_OlYfINa7ymGDr-6oCMXoxC-Mv0tZ_kHZfQlf9qhf8yMFCBQv-ziomUeMOkDfb3lR3c_FkBuEOm7nbDxi7u_pNRbvkLoF3pIruRaZoMNoo52NDFM9_0BxLKzVCi11B8Dj67TK38ByUmG94S0a95aC2n2ue-I0cFfdU0pObkltQuBJt8T3LgWAzu9xtDoJYAEorsrEiDEwiMsVCVcw3M5QQtD46pnIoIxLSdy4t0tb5HduIUN_PvvSxwfCWibQ1bmM20wDZW_i3AA3KfI_AnUg.jpg"
+        },
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-2-f8d2b4afee24-v9.jpg",
+          "feed_url": "data/channels/pgp-official/media/posts/2030-2-f8d2b4afee24-v9.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-2-f8d2b4afee24-v9.jpg",
+          "thumb_width": 800,
+          "thumb_height": 800,
+          "full_width": 1880,
+          "full_height": 1880,
+          "source_width": 1880,
+          "source_height": 1880,
+          "source_url": "https://cdn4.telesco.pe/file/DulrdyahqlZiK9G1lf8E0MlhukoaW7c-NpJHQ5IfU6luLY5HGP5P_NA9DiGCi7PyqNb9_S-HfXWSvaNXCzXaPcDJ39pvH4riy09xRFeM7-2NMBQbpcIbI9QG0cNh6W9VxFkE_NUDNOiZOiC8KhcuyiaE_v7OKQtiDlHgZDo87PSbb-4XpjVx9cMZRx28kEA_QfzepokG2GuN1KFp3qSaqTExfbINVyx1SArtCv68pXhRr8sMmwCILobF_aJp-EoN9dSiGCIwVJ_ndi7r_o49ywgtjaRfLnStI2zIZw5PXeuvEyURnnBwiX0x8O-4-P-eirVCeSqdJijd15L4zNYckA.jpg"
+        },
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-3-e5b4db16f8d5-v9.jpg",
+          "feed_url": "data/channels/pgp-official/media/posts/2030-3-e5b4db16f8d5-v9.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-3-e5b4db16f8d5-v9.jpg",
+          "thumb_width": 800,
+          "thumb_height": 800,
+          "full_width": 1880,
+          "full_height": 1880,
+          "source_width": 1880,
+          "source_height": 1880,
+          "source_url": "https://cdn4.telesco.pe/file/dDjuclmZ1a3KeBBWl9bKF8mEUoscoecj9Q_O8i4u4shJEr9W8mM7oMFn9PJKNd-1H-KptNfqrUFrQydesQOAFBd0R50hEWEncX_HJr4cHRAv5UaOktdyUDPEphO6zC_ZW3ntV83flvW_sk0_nneH0jpxDQULAtXYUjhkcdp-m4prUtTgFQKTvHAUWMIEpVegMnpLLHEqamgdNywgAsrzxcpbaFnQPl_Apsq-dy8JNQtzddgRY56MOd5OPL8QQJxPhvs_DVzokw5_ZoRLURJZYACno6fdKMmytTfeaqOWtSTgLi2ddJpGtJiT4oLfBQRyqoYKn-NGj5-0J2PO3AuBPA.jpg"
+        },
+        {
+          "thumb_url": "data/channels/pgp-official/media/posts/thumbs/2030-4-5a8e857debb6-v9.jpg",
+          "feed_url": "data/channels/pgp-official/media/posts/2030-4-5a8e857debb6-v9.jpg",
+          "full_url": "data/channels/pgp-official/media/posts/2030-4-5a8e857debb6-v9.jpg",
+          "thumb_width": 800,
+          "thumb_height": 800,
+          "full_width": 1880,
+          "full_height": 1880,
+          "source_width": 1880,
+          "source_height": 1880,
+          "source_url": "https://cdn4.telesco.pe/file/CmWDIVFGQ0ccMWQlJe0VvgiL5dxw8YMHS31_puD0R8Pfvx76Ueu24ZBfzrc1k7sPHLLcWp7mpX0VxEat32QhQp3ubjmFnzTsKcKT014_MMuzMZx1Hj2jj-kmyp5qPphkKfuprFJbpeQvgUpWj_yB3MCx5KtimXwijYVc5CacbianXGb3GlvZPIrSecyWjHW9QER42QKC1_M2uEStXZ5Z-3xkjcoqFpWXIECp7REKAf5CxP_3cCfc52xjXUgOuC35XmXj6KNw6QH7NkZbc0SGf8W-OgVWcPioYZrI5wQ5WqH1nSIF9jaNqMQjio6NKNV08nGXF0MAJXnuowlE8XlCvw.jpg"
+        }
+      ],
+      "video_url": null,
+      "videos": [],
+      "tg_url": "https://t.me/pgp_official/2030",
+      "forwarded_from": null,
+      "reply_to": null
+    },
     {
       "id": 2028,
       "date": "2026-10-07T10:00:01+00:00",
